@@ -1,0 +1,6 @@
+{
+  "name": "LumenOS",
+  "description": "A modern web-based desktop operating system featuring a PC games launcher, real-time messaging with WebRTC voice and video calls, a cinema movie player, and persistent system settings.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
